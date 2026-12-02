@@ -30,11 +30,11 @@ I'm a talkative developer who documents life through code and words.
 <!--START_SECTION:waka-->
 
 ```txt
-Other              18 hrs 39 mins        ███████████████████░░░░░░   75.62 %
-Markdown           2 hrs 51 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.61 %
-Python             55 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 %
-reStructuredText   40 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.73 %
-Dart               23 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.57 %
+Other         22 hrs 45 mins        ████████████████░░░░░░░░░   63.95 %
+Markdown      5 hrs 16 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.82 %
+Fork          3 hrs 23 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.55 %
+JSON          1 hr 5 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.08 %
+HTML          41 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.94 %
 ```
 
 <!--END_SECTION:waka-->
