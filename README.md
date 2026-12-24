@@ -30,11 +30,9 @@ I'm a talkative developer who documents life through code and words.
 <!--START_SECTION:waka-->
 
 ```txt
-Other      24 hrs                ██████████████▓░░░░░░░░░░   58.35 %
-Markdown   15 hrs 16 mins        █████████▒░░░░░░░░░░░░░░░   37.10 %
-Fork       1 hr 51 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 %
-YAML       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 %
-Makefile   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Other      24 hrs 26 mins        ███████████████▒░░░░░░░░░   61.84 %
+Markdown   13 hrs 13 mins        ████████▒░░░░░░░░░░░░░░░░   33.47 %
+Fork       1 hr 51 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   04.69 %
 ```
 
 <!--END_SECTION:waka-->
